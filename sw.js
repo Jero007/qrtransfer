@@ -1,6 +1,6 @@
 // A separate cache per deployment path also supports GitHub Pages subdirectories.
 const prefix = 'qrtrans:' + self.registration.scope + ':'
-const version = prefix + '564f47e17639f3e1'
+const version = prefix + '34a79e501e0cce09'
 const assets = ['./', 'manifest.webmanifest', 'icon.png', 'licenses.txt']
 const urls = assets.map((path) => new URL(path, self.registration.scope).href)
 self.addEventListener('install', (event) => {
